@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <!-- Sticky Note Background -->
+  <rect x="8" y="12" width="104" height="96" rx="16" ry="16" fill="#FEF08A" stroke="#FDE047" stroke-width="2"/>
+  
+  <!-- Washi Tape on top -->
+  <rect x="44" y="4" width="32" height="12" rx="4" ry="4" fill="#FDE047" fill-opacity="0.9" stroke="#FDE047" stroke-opacity="0.3" stroke-width="0.5"/>
+  
+  <!-- Push pin -->
+  <circle cx="24" cy="24" r="8" fill="#CA8A04" stroke="#FDE047" stroke-width="1.5"/>
+  <circle cx="24" cy="24" r="4" fill="#FEF08A"/>
+  
+  <!-- "MN" Handwritten text -->
+  <text x="60" y="72" text-anchor="middle" font-family="'Caveat', cursive" font-size="36" font-weight="700" fill="#2D2824" letter-spacing="2">
+    MN
+  </text>
+  
+  <!-- Small decorative lines like handwritten text -->
+  <path d="M30 88 Q45 82 60 88 Q75 94 90 88" stroke="#2D2824" stroke-width="1.5" fill="none" opacity="0.4"/>
+  <path d="M35 96 Q50 90 60 96 Q70 102 85 96" stroke="#2D2824" stroke-width="1" fill="none" opacity="0.3"/>
+</svg>
